@@ -16,6 +16,8 @@ This is a project reference for engineering decisions, with a practical starting
 
 ## Start here
 
+Run the [agent harness starter](starter/README.md) to see a complete tool loop and check its behavior with offline evals.
+
 - **Planning a project.** Open the project starter and choose one verifiable user outcome. Use the harness decision table to pick a baseline.
 - **Taking a prototype to production.** Start with the eval and cloud chapters. Exercise the failure and recovery paths with test accounts and real state checks.
 - **Improving an existing agent.** Select an observed failure cluster, establish a reproducible baseline, and compare a small candidate change on held-out cases.

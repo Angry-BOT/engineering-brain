@@ -2,6 +2,13 @@
 
 Use this page when opening a new agent project or when a prototype is ready for a reliability review. The example uses an internal support draft agent, with seeded fixtures, a human approval boundary and a verified outcome.
 
+Try the [runnable starter](starter/README.md) with Node.js. It uses fictional tickets from an in-memory table, including the duplicate-name example from the [eval guide](03-evals.md). Run these commands from the repository root.
+
+```sh
+node agent-harness-engineering/starter/run.mjs T-42
+node agent-harness-engineering/starter/evals.mjs
+```
+
 ## Project design record
 
 Copy this into a project brief. Start with the task, evidence and release criteria. Fill in the operational fields before enabling background work or tool writes.
